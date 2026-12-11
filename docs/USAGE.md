@@ -25,7 +25,7 @@ jobs:
   template:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Setup mustache template
         uses: martoc/action-setup-mo@v0
